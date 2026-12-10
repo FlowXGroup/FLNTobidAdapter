@@ -101,7 +101,20 @@
 
 - (UIView *)adLogoView {
     if (!_adLogoView) {
-        _adLogoView = [[UIView alloc] initWithFrame:CGRectZero];
+        UIView *container = [[UIView alloc] initWithFrame:CGRectZero];
+        UIView *gray = self.dataObject.logoView;
+        CGSize logoSize = gray.frame.size;   // FLN 自己的 logo 尺寸
+        if (CGSizeEqualToSize(logoSize, CGSizeZero)) {
+            logoSize = CGSizeMake(55, 22);
+        }
+        container.frame = CGRectMake(0, 0, logoSize.width, logoSize.height);
+        if (gray) {
+            [gray removeFromSuperview];
+            gray.frame = container.bounds;
+            gray.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
+            [container addSubview:gray];
+        }
+        _adLogoView = container;
     }
     return _adLogoView;
 }
