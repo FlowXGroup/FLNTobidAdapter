@@ -7,7 +7,7 @@ ToBid 自定义 Adapter，依赖 `FLNAdSDK`（CocoaPods）与 `ToBid-iOS-RC`。
 ## 要求
 
 - iOS 13.0+
-- `FLNAdSDK` 6.2.3.12（Podfile 需声明 git 源）
+- `FLNAdSDK` 6.2.3.13（Podfile 需声明 git 源）
 - `ToBid-iOS-RC` 5.10.2（或兼容的 ToBid / WindMillSDK）
 - **不要**同时集成 `MintegralAdapter` / MTGSDK（与 FLNAdSDK 存在 `_where` 符号冲突）
 
@@ -19,11 +19,11 @@ use_frameworks!
 
 pod 'FLNAdSDK',
   :git => 'https://github.com/FlowXGroup/FLNAdSDK-iOS.git',
-  :tag => '6.2.3.12'
+  :tag => '6.2.3.13'
 
 pod 'FLNTobidAdapter',
   :git => 'git@github.com:FlowXGroup/FLNTobidAdapter.git',
-  :tag => '1.0.6'
+  :tag => '1.0.7'
 # 本地调试可用：:path => '../FLNTobidAdapter'
 
 pod 'ToBid-iOS-RC', '5.10.2', :subspecs => [

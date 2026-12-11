@@ -28,7 +28,7 @@
 }
 
 - (NSString *)adapterVersion {
-    return @"1.0.6";
+    return @"1.0.7";
 }
 
 - (NSString *)networkSdkVersion {
